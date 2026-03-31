@@ -1,0 +1,40 @@
+.stopWatch {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+.time {
+  font-size: 40px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+}
+
+.buttons button:nth-child(1) {
+  background-color: green;
+  color: white;
+}
+
+.buttons button:nth-child(2) {
+  background-color: orange;
+  color: white;
+}
+
+.buttons button:nth-child(3) {
+  background-color: red;
+  color: white;
+}
